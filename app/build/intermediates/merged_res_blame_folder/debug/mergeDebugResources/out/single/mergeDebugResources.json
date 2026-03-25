@@ -1,0 +1,146 @@
+[
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\layout_activity_landing.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\layout\\activity_landing.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\anim_slide_in_left.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\anim\\slide_in_left.xml"
+    },
+    {
+        "merged": "com.labassist.virtuallab.app-debug-4:/layout_activity_experiments_list.xml.flat",
+        "source": "com.labassist.virtuallab.app-main-6:/layout/activity_experiments_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\drawable_ic_check.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\drawable\\ic_check.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\drawable_btn_primary_bg.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\drawable\\btn_primary_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\layout_activity_experiments_list.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\layout\\activity_experiments_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\drawable_badge_counter_bg.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\drawable\\badge_counter_bg.xml"
+    },
+    {
+        "merged": "com.labassist.virtuallab.app-debug-4:/layout_item_experiment.xml.flat",
+        "source": "com.labassist.virtuallab.app-main-6:/layout/item_experiment.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\drawable_bg_canvas_container.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\drawable\\bg_canvas_container.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\anim_fade_in_up.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\anim\\fade_in_up.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\drawable_badge_step.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\drawable\\badge_step.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\layout_item_step.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\layout\\item_step.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\layout_activity_experiment.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\layout\\activity_experiment.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\anim_slide_in_right.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\anim\\slide_in_right.xml"
+    },
+    {
+        "merged": "com.labassist.virtuallab.app-debug-4:/layout_activity_landing.xml.flat",
+        "source": "com.labassist.virtuallab.app-main-6:/layout/activity_landing.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\drawable_badge_completed.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\drawable\\badge_completed.xml"
+    },
+    {
+        "merged": "com.labassist.virtuallab.app-debug-4:/drawable_hero_gradient_light.xml.flat",
+        "source": "com.labassist.virtuallab.app-main-6:/drawable/hero_gradient_light.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\drawable_ic_chemistry.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\drawable\\ic_chemistry.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\anim_hero_entry.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\anim\\hero_entry.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\drawable_circle_bg_light.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\drawable\\circle_bg_light.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\anim_slide_out_left.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\anim\\slide_out_left.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\drawable_btn_share_bg.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\drawable\\btn_share_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\layout_activity_completion.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\layout\\activity_completion.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\drawable_ic_circuit.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\drawable\\ic_circuit.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\anim_touch_scale_up.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\anim\\touch_scale_up.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\drawable_ic_pendulum.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\drawable\\ic_pendulum.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\drawable_btn_primary_action_bg.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\drawable\\btn_primary_action_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\anim_card_entry.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\anim\\card_entry.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\drawable_ic_ohms_law.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\drawable\\ic_ohms_law.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\anim_touch_scale_down.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\anim\\touch_scale_down.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\drawable_hero_gradient.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\drawable\\hero_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\drawable_ic_check_circle.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\drawable\\ic_check_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\layout_item_experiment.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\layout\\item_experiment.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\drawable_btn_nav_bg.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\drawable\\btn_nav_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\anim_pop_in.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\anim\\pop_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-debug-4:\\anim_slide_out_right.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.13\\com.labassist.virtuallab.app-main-6:\\anim\\slide_out_right.xml"
+    }
+]

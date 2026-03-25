@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Virtual Lab Guide</string>
+    <string name="experiments_title">Virtual Lab Experiments</string>
+    <string name="btn_previous">Previous</string>
+    <string name="btn_next">Next</string>
+    <string name="btn_finish">Finish</string>
+    <string name="btn_share">Share Certificate</string>
+    <string name="btn_back_to_list">Back to Experiments</string>
+    <string name="step_format">Step %1$d of %2$d</string>
+    <string name="steps_format">%1$d steps</string>
+    <string name="completed_label">Completed</string>
+    <string name="certificate_title">Certificate of Completion</string>
+    <string name="student_name">Student</string>
+    <string name="completion_date_format">Completed on %1$s</string>
+    <string name="share_message">🎉 I completed the \"%1$s\" experiment in Virtual Lab Guide! 🔬🧪</string>
+    <string name="share_chooser_title">Share via</string>
+
+    <!-- Experiment Titles -->
+    <string name="exp_series_circuit">Series Circuit</string>
+    <string name="exp_acid_base_titration">Acid-Base Titration</string>
+    <string name="exp_pendulum_motion">Pendulum Motion</string>
+    <string name="exp_ohms_law">Ohm\'s Law</string>
+
+    <!-- Series Circuit Steps -->
+    <string name="sc_step1">Gather components: battery (9V), two resistors (100Ω each), connecting wires, and a switch. Lay them out on the workbench.</string>
+    <string name="sc_step2">Connect the positive terminal of the battery to one end of the switch using a wire. This starts the series circuit path.</string>
+    <string name="sc_step3">Connect the other end of the switch to the first resistor (R1). Then connect R1 to the second resistor (R2) in series.</string>
+    <string name="sc_step4">Complete the circuit by connecting the free end of R2 back to the negative terminal of the battery.</string>
+    <string name="sc_step5">Close the switch and measure the total voltage across both resistors. Verify that V_total = V_R1 + V_R2.</string>
+
+    <!-- Acid-Base Titration Steps -->
+    <string name="ab_step1">Set up the burette stand and fill the burette with 0.1M NaOH solution. Record the initial reading.</string>
+    <string name="ab_step2">Pipette 25 mL of the unknown HCl solution into a clean conical flask. Add 2–3 drops of phenolphthalein indicator.</string>
+    <string name="ab_step3">Slowly open the stopcock and add NaOH drop by drop while swirling the flask gently.</string>
+    <string name="ab_step4">Watch for the endpoint: the solution turns from colorless to a persistent pale pink. Close the stopcock immediately.</string>
+    <string name="ab_step5">Record the final burette reading. Calculate the volume of NaOH used (V_NaOH = final − initial).</string>
+    <string name="ab_step6">Use C1·V1 = C2·V2 to calculate the concentration of HCl. Repeat for accuracy.</string>
+
+    <!-- Pendulum Motion Steps -->
+    <string name="pm_step1">Attach a small metal bob to one end of a 1-meter string. Tie the other end to a rigid support (clamp stand).</string>
+    <string name="pm_step2">Pull the bob to one side making a small angle (≤ 15°) with the vertical. Mark the rest position on a ruler below.</string>
+    <string name="pm_step3">Release the bob without pushing it. Let it swing freely in a single plane. Observe the periodic back-and-forth motion.</string>
+    <string name="pm_step4">Using a stopwatch, time 20 complete oscillations. Divide total time by 20 to get the time period T.</string>
+    <string name="pm_step5">Verify with T = 2π√(L/g). Calculate g from your data and compare with 9.8 m/s².</string>
+
+    <!-- Ohm's Law Steps -->
+    <string name="ol_step1">Set up the circuit: connect a battery, an ammeter (in series), a resistor, and a voltmeter (in parallel with the resistor).</string>
+    <string name="ol_step2">Start with the lowest voltage setting. Record the ammeter (I) and voltmeter (V) readings.</string>
+    <string name="ol_step3">Increase the voltage in small steps. At each step, record both I and V values in a data table.</string>
+    <string name="ol_step4">Plot a graph of V (y-axis) vs I (x-axis). Observe that the points form a straight line through the origin.</string>
+    <string name="ol_step5">Calculate the slope of the line: R = V/I. Verify this matches the marked resistance of the resistor.</string>
+</resources>

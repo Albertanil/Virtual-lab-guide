@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand / Primary Colors (Study-Friendly Emerald) -->
+    <color name="primary">#10B981</color>
+    <color name="primary_dark">#065F46</color>
+    <color name="primary_light">#ECFDF5</color>
+    <color name="accent_emerald">#10B981</color>
+    
+    <!-- Status Colors -->
+    <color name="completed">#10B981</color>
+    <color name="error">#EF4444</color>
+    <color name="pending">#94A3B8</color>
+    
+    <!-- Backgrounds & Surfaces (Premium Light) -->
+    <color name="background">#F5F7FA</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="divider">#E2E8F0</color>
+    
+    <!-- Typography (High Contrast for Reading) -->
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="badge_text">#FFFFFF</color>
+
+    <!-- Category Accent Colors (Vibrant but Professional) -->
+    <color name="circuit">#F59E0B</color>
+    <color name="chemistry">#10B981</color>
+    <color name="physics">#3B82F6</color>
+    <color name="certificate_accent">#10B981</color>
+</resources>

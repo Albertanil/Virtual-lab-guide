@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <!-- Certificate card centered on screen -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/card_certificate"
+        android:layout_width="@dimen/certificate_width"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="@dimen/certificate_radius"
+        app:cardElevation="@dimen/certificate_elevation"
+        app:cardBackgroundColor="@color/card_bg"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:padding="@dimen/certificate_padding">
+
+            <!-- Checkmark icon -->
+            <ImageView
+                android:id="@+id/img_checkmark"
+                android:layout_width="@dimen/checkmark_size"
+                android:layout_height="@dimen/checkmark_size"
+                android:src="@drawable/ic_check_circle"
+                android:contentDescription="Completed"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Certificate title -->
+            <TextView
+                android:id="@+id/tv_certificate_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/certificate_title"
+                android:textAppearance="@style/TextAppearance.VirtualLabGuide.ScreenTitle"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Experiment name -->
+            <TextView
+                android:id="@+id/tv_experiment_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.VirtualLabGuide.CardTitle"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Student name -->
+            <TextView
+                android:id="@+id/tv_student_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.VirtualLabGuide.TimelineLabel"
+                android:textColor="@color/text_secondary"
+                android:layout_marginBottom="4dp" />
+
+            <!-- Date -->
+            <TextView
+                android:id="@+id/tv_completion_date"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.VirtualLabGuide.TimelineLabel"
+                android:textColor="@color/text_secondary"
+                android:textStyle="normal"
+                android:layout_marginBottom="24dp" />
+
+            <!-- Share button -->
+            <Button
+                android:id="@+id/btn_share"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="@string/btn_share"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:backgroundTint="@color/primary"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Back to list button -->
+            <Button
+                android:id="@+id/btn_back"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="@string/btn_back_to_list"
+                android:textColor="@color/primary"
+                android:textStyle="bold"
+                android:background="?android:attr/selectableItemBackground" />
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
